@@ -4,5 +4,5 @@ Welcome to the AndroidSamples wiki!
 
 # Table of contents
 
-1。
-2。
+Category 1  
+Category 2  
